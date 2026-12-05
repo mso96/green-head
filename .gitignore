@@ -1,0 +1,32 @@
+# ESP-IDF build output and regenerated config
+/firmware/build/
+/firmware/tone-test/build/
+managed_components/
+sdkconfig
+sdkconfig.old
+dist/
+
+# Local flash backups (may contain device-specific data)
+backups/
+
+# Audio: never commit music. Put your own files in firmware/songs/.
+*.mp3
+*.wav
+*.flac
+*.ogg
+*.m4a
+*.aac
+
+# Logs written by the helper scripts
+*.log
+board-log.txt
+
+# Secrets
+.env
+.env.*
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+__pycache__/
